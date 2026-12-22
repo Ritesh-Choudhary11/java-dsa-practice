@@ -46,7 +46,7 @@ public class candidates_3 {
         int k=3;
         int n=7;
         int index = 0;
-        int candidates[] = {1,2,3,4,5,6,7,8,9};
+        int candidates[] ={1,2,3,4,5,6,7,8,9};
         Arrays.sort(candidates);
         List<List<Integer>> ans = new ArrayList<>();
         List<Integer> output = new ArrayList<>();
